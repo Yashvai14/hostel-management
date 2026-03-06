@@ -1,0 +1,102 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env/
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+*.log
+
+# Database
+*.db
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test cache
+.pytest_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Large archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# Large media files
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.flv
+*.wmv
+
+# Audio
+*.mp3
+*.wav
+*.flac
+
+# Large datasets
+*.csv
+*.tsv
+*.jsonl
+*.parquet
+*.h5
+*.hdf5
+
+# Machine learning models
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pb
+*.tflite
+*.model
+*.joblib
+*.pkl
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+
+# Build outputs
+dist/
+build/
+out/
+target/
+
+# Dependency folders (very large)
+node_modules/
+venv/
+.env/
+__pycache__/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
